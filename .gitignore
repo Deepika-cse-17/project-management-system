@@ -1,6 +1,16 @@
-"node_modules/" 
-".env" 
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs & OS/Editor files
+npm-debug.log*
+.DS_Store
+.vscode/
+
 # Ignore local backup files
 *.bak
 *~
- 
